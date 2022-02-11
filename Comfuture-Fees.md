@@ -69,4 +69,5 @@ remint_point 取整[0, 255]，调节范围1%~255%
 ## 6. Bid and Remint
 
 Bid fees = transaction_payment + service_fee + tax_fee + to_seller
+
 Remint fees = transaction_payment + remint_fee
