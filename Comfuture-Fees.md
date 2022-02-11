@@ -35,7 +35,8 @@ remint_transaction_payment_2
 
 = 4.1977 MINI
 
-![image](https://user-images.githubusercontent.com/8869892/153552949-7ee141a9-ab72-4985-a785-98771875d9de.png)
+![image](https://user-images.githubusercontent.com/8869892/153557721-e43b220f-8991-44ad-81ec-73e6f8d781a4.png)
+
 
 ## 3. service_fee
 service_fee = nft_price / 10000 * fee_point
