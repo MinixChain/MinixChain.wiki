@@ -65,3 +65,8 @@ remint_point 取整[0, 255]，调节范围1%~255%
 |-|-|-|-|-|-|-|-|-|
 |remint_base	|1	|2	|4	|8	|16	|32	|64	|128	|256|
 |remint_point=25	|0.25	|0.5	|1	|2	|4	|8	|16	|32	|64|
+
+## 6. Bid and Remint
+
+Bid fees = transaction_payment + service_fee + tax_fee + to_seller
+Remint fees = transaction_payment + remint_fee
